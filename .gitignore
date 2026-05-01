@@ -1,0 +1,6 @@
+*.fa
+*.vcf
+*.out
+*.err
+results/
+logs/
